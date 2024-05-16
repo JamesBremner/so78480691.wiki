@@ -20,3 +20,5 @@ This kind of problem can be solved using the Edmonds–Karp maximum flow algorit
 - Add an edge with capacity 8 from each time to the sink
 - Apply Edmonds–Karp
 - Output all class times that have non-zero flow
+
+To enforce the 'even classes on each day' constraint, an iterative approach is required.  If the first run produces too many classes for a student on one day, remove the edges between one of the classes and the times on that day, and run E-K again.  Repeat until you are satisfied the schedule is sufficient even.
